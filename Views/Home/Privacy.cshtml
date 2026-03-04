@@ -1,0 +1,14 @@
+﻿@model EntryLoggerApp.Models.EntryLog
+
+<h2>Latest Entry Details</h2>
+
+@if (Model != null)
+{
+    <p><strong>Date:</strong> @Model.Date</p>
+    <p><strong>Time:</strong> @Model.Time</p>
+    <p><strong>IP Address:</strong> @Model.IpAddress</p>
+}
+else
+{
+    <p>No entries found.</p>
+}
