@@ -1,5 +1,7 @@
 using EntryLoggerApp.Services;
 var builder = WebApplication.CreateBuilder(args);
+//Allow other devices
+builder.WebHost.UseUrls("http://0.0.0.0:5265");
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
